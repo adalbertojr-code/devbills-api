@@ -32,6 +32,30 @@ TypeScript, Fastify, Prisma, PostgreSQL, Zod e Biome.
 - `DELETE /api/transactions/:id`
 - `GET /api/users/info`
 
+## Exemplo de resposta
+
+Resposta do resumo do mês:
+
+```json
+{
+  "entradas": 3500,
+  "saidas": 200.5,
+  "saldo": 3299.5
+}
+```
+
+Exemplo de transação criada:
+
+```json
+{
+  "descricao": "Mercado",
+  "valor": 200.5,
+  "data": "2026-12-10",
+  "categoria": "Alimentação",
+  "tipo": "despesa"
+}
+```
+
 ## Autor
 
 Adalberto Domingos da Costa Júnior, AI Engineer em especialização.
